@@ -1,0 +1,140 @@
+{
+  "company_code": {
+    "1000": {"CompanyCode": "1000", "CompanyCodeName": "SAP SE", "Currency": "EUR", "Country": "DE"},
+    "2000": {"CompanyCode": "2000", "CompanyCodeName": "SAP US Inc", "Currency": "USD", "Country": "US"}
+  },
+  "controlling_area": {
+    "1000": {"ControllingArea": "1000", "ControllingAreaName": "CO Europe", "Currency": "EUR"},
+    "2000": {"ControllingArea": "2000", "ControllingAreaName": "CO Americas", "Currency": "USD"}
+  },
+  "plant": {
+    "1000": {"Plant": "1000", "PlantName": "Plant Hamburg", "CompanyCode": "1000", "Country": "DE"},
+    "1100": {"Plant": "1100", "PlantName": "Plant Berlin", "CompanyCode": "1000", "Country": "DE"},
+    "2000": {"Plant": "2000", "PlantName": "Plant New York", "CompanyCode": "2000", "Country": "US"}
+  },
+  "storage_location": {
+    "1000|0001": {"Plant": "1000", "StorageLocation": "0001", "StorageLocationName": "Main Warehouse"},
+    "1000|0002": {"Plant": "1000", "StorageLocation": "0002", "StorageLocationName": "High-rack Storage"},
+    "1100|0001": {"Plant": "1100", "StorageLocation": "0001", "StorageLocationName": "Main Warehouse Berlin"}
+  },
+  "valuation_area": {
+    "1000": {"ValuationArea": "1000", "ValuationAreaName": "Plant 1000"},
+    "1100": {"ValuationArea": "1100", "ValuationAreaName": "Plant 1100"}
+  },
+  "sales_organization": {
+    "1000": {"SalesOrganization": "1000", "SalesOrganizationName": "Germany", "CompanyCode": "1000"},
+    "2000": {"SalesOrganization": "2000", "SalesOrganizationName": "USA", "CompanyCode": "2000"}
+  },
+  "distribution_channel": {
+    "10": {"DistributionChannel": "10", "DistributionChannelName": "Direct Sales"},
+    "20": {"DistributionChannel": "20", "DistributionChannelName": "Retail"}
+  },
+  "division": {
+    "00": {"Division": "00", "DivisionName": "Cross-division"},
+    "01": {"Division": "01", "DivisionName": "Pumps"}
+  },
+  "purchasing_organization": {
+    "1000": {"PurchasingOrganization": "1000", "PurchasingOrganizationName": "Purchasing Org DE"},
+    "2000": {"PurchasingOrganization": "2000", "PurchasingOrganizationName": "Purchasing Org US"}
+  },
+  "purchasing_group": {
+    "001": {"PurchasingGroup": "001", "PurchasingGroupName": "Electronics"},
+    "002": {"PurchasingGroup": "002", "PurchasingGroupName": "Raw Materials"}
+  },
+  "product_type": {
+    "FERT": {"ProductType": "FERT", "ProductTypeName": "Finished Product"},
+    "ROH": {"ProductType": "ROH", "ProductTypeName": "Raw Material"},
+    "HALB": {"ProductType": "HALB", "ProductTypeName": "Semi-finished Product"},
+    "HAWA": {"ProductType": "HAWA", "ProductTypeName": "Trading Goods"},
+    "DIEN": {"ProductType": "DIEN", "ProductTypeName": "Services"}
+  },
+  "product_group": {
+    "001": {"ProductGroup": "001", "ProductGroupName": "Pumps"},
+    "002": {"ProductGroup": "002", "ProductGroupName": "Electronics"}
+  },
+  "unit_of_measure": {
+    "EA": {"UnitOfMeasure": "EA", "UnitOfMeasureName": "Each"},
+    "KG": {"UnitOfMeasure": "KG", "UnitOfMeasureName": "Kilogram"},
+    "L": {"UnitOfMeasure": "L", "UnitOfMeasureName": "Litre"},
+    "M": {"UnitOfMeasure": "M", "UnitOfMeasureName": "Metre"},
+    "PC": {"UnitOfMeasure": "PC", "UnitOfMeasureName": "Piece"}
+  },
+  "valuation_class": {
+    "3000": {"ValuationClass": "3000", "ValuationClassName": "Finished Products"},
+    "3001": {"ValuationClass": "3001", "ValuationClassName": "Semi-finished Products"},
+    "3100": {"ValuationClass": "3100", "ValuationClassName": "Raw Materials"}
+  },
+  "account_group": {
+    "0001": {"AccountGroup": "0001", "AccountGroupName": "SAP"},
+    "KUNA": {"AccountGroup": "KUNA", "AccountGroupName": "Sold-to Party"},
+    "LIEF": {"AccountGroup": "LIEF", "AccountGroupName": "Vendor"}
+  },
+  "payment_terms": {
+    "0001": {"PaymentTerms": "0001", "PaymentTermsName": "Payable immediately"},
+    "0002": {"PaymentTerms": "0002", "PaymentTermsName": "14 days 2% discount"},
+    "0030": {"PaymentTerms": "0030", "PaymentTermsName": "30 days net"}
+  },
+  "tax_code": {
+    "V1": {"TaxCode": "V1", "TaxCodeName": "Input tax 19%", "Country": "DE"},
+    "A1": {"TaxCode": "A1", "TaxCodeName": "Output tax 19%", "Country": "DE"}
+  },
+  "currency": {
+    "EUR": {"Currency": "EUR", "CurrencyName": "Euro"},
+    "USD": {"Currency": "USD", "CurrencyName": "US Dollar"},
+    "GBP": {"Currency": "GBP", "CurrencyName": "British Pound"}
+  },
+  "chart_of_accounts": {
+    "INT": {"ChartOfAccounts": "INT", "ChartOfAccountsName": "Chart of Accounts INT"},
+    "CAUS": {"ChartOfAccounts": "CAUS", "ChartOfAccountsName": "Chart of Accounts USA"}
+  },
+  "asset_class": {
+    "1000": {"AssetClass": "1000", "AssetClassName": "Buildings"},
+    "2000": {"AssetClass": "2000", "AssetClassName": "Machinery"},
+    "3000": {"AssetClass": "3000", "AssetClassName": "Vehicles"}
+  },
+  "depreciation_area": {
+    "01": {"DepreciationArea": "01", "DepreciationAreaName": "Book Depreciation"},
+    "15": {"DepreciationArea": "15", "DepreciationAreaName": "Tax Depreciation"}
+  },
+  "number_range_object": {
+    "MATBELEG": {"NumberRangeObject": "MATBELEG", "Description": "Material Document"},
+    "DEBITOR": {"NumberRangeObject": "DEBITOR", "Description": "Customer Number Range"}
+  },
+  "mrp_controller": {
+    "001": {"MRPController": "001", "MRPControllerName": "MRP Controller 001", "Plant": "1000"},
+    "002": {"MRPController": "002", "MRPControllerName": "MRP Controller 002", "Plant": "1000"}
+  },
+  "work_center_category": {
+    "0001": {"WorkCenterCategory": "0001", "WorkCenterCategoryName": "Machine"},
+    "0002": {"WorkCenterCategory": "0002", "WorkCenterCategoryName": "Labor"}
+  },
+  "profit_center_group": {
+    "H1": {"ProfitCenterGroup": "H1", "ProfitCenterGroupName": "Corporate"},
+    "H2": {"ProfitCenterGroup": "H2", "ProfitCenterGroupName": "Operations"}
+  },
+  "cost_center_group": {
+    "H1": {"CostCenterGroup": "H1", "CostCenterGroupName": "Corporate"},
+    "H2": {"CostCenterGroup": "H2", "CostCenterGroupName": "Production"}
+  },
+  "purchasing_info_category": {
+    "0": {"PurchasingInfoCategory": "0", "Name": "Standard"},
+    "1": {"PurchasingInfoCategory": "1", "Name": "Consignment"}
+  },
+  "incoterms": {
+    "CIF": {"Incoterms": "CIF", "IncotermsName": "Cost Insurance and Freight"},
+    "EXW": {"Incoterms": "EXW", "IncotermsName": "Ex Works"},
+    "FOB": {"Incoterms": "FOB", "IncotermsName": "Free on Board"}
+  },
+  "shipping_condition": {
+    "01": {"ShippingCondition": "01", "ShippingConditionName": "Standard"},
+    "02": {"ShippingCondition": "02", "ShippingConditionName": "Express"}
+  },
+  "loading_group": {
+    "0001": {"LoadingGroup": "0001", "LoadingGroupName": "Manual"},
+    "0002": {"LoadingGroup": "0002", "LoadingGroupName": "Forklift"}
+  },
+  "transportation_group": {
+    "0001": {"TransportationGroup": "0001", "TransportationGroupName": "On pallets"},
+    "0002": {"TransportationGroup": "0002", "TransportationGroupName": "Bulk"}
+  }
+}

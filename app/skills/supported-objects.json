@@ -1,0 +1,30 @@
+{
+  "objects": [
+    {"canonical": "Product / Material Master", "aliases": ["Product", "Material Master", "Material", "MARA", "MARC", "MARD", "MAKT"]},
+    {"canonical": "Business Partner - Customer", "aliases": ["Customer", "BP Customer", "Sold-to Party", "KNA1"]},
+    {"canonical": "Business Partner - Supplier", "aliases": ["Vendor", "Supplier", "BP Supplier", "LFA1"]},
+    {"canonical": "Business Partner", "aliases": ["BP", "Business Partner General"]},
+    {"canonical": "Bank", "aliases": ["Bank Master", "BNKA"]},
+    {"canonical": "GL Account", "aliases": ["G/L Account", "GL Account", "General Ledger Account", "SKA1", "SKB1"]},
+    {"canonical": "GL Account Balance", "aliases": ["GL Balance", "G/L Balance", "Account Balance", "BKPF", "BSEG"]},
+    {"canonical": "Cost Center", "aliases": ["Cost Centre", "CSKS", "CSKT"]},
+    {"canonical": "Profit Center", "aliases": ["Profit Centre", "CEPC", "CEPCT"]},
+    {"canonical": "Fixed Asset", "aliases": ["Asset", "Fixed Assets", "ANLA", "ANLB"]},
+    {"canonical": "Asset Transaction", "aliases": ["Asset Posting", "Asset Value", "ANLC"]},
+    {"canonical": "Activity Type", "aliases": ["Activity", "Cost Center Activity", "CSLA"]},
+    {"canonical": "Bill of Materials", "aliases": ["BOM", "Bill of Material", "STKO", "STPO"]},
+    {"canonical": "Routing", "aliases": ["Task List", "PLKO", "PLPO"]},
+    {"canonical": "Work Center", "aliases": ["Workcenter", "Work Centre", "CRHD"]},
+    {"canonical": "Production Version", "aliases": ["Prod Version", "MAST"]},
+    {"canonical": "Purchasing Info Record", "aliases": ["Info Record", "PIR", "EINA", "EINE"]},
+    {"canonical": "Source List", "aliases": ["Source Determination", "EORD"]},
+    {"canonical": "Purchase Order", "aliases": ["PO", "EKKO", "EKPO"]},
+    {"canonical": "Sales Order", "aliases": ["Order", "SO", "VBAK", "VBAP"]},
+    {"canonical": "Pricing Condition", "aliases": ["Condition Record", "Price Condition", "KONP", "KONV"]},
+    {"canonical": "Material Inventory Balance", "aliases": ["Stock Balance", "Inventory Balance", "Opening Stock", "MARD", "MBEW"]},
+    {"canonical": "Batch", "aliases": ["Batch Master", "MCH1", "MCHA"]},
+    {"canonical": "Equipment", "aliases": ["Equipment Master", "EQUI", "EQKT"]},
+    {"canonical": "Functional Location", "aliases": ["Functional Loc", "IFLOT", "IFLOTX"]},
+    {"canonical": "Project / WBS Element", "aliases": ["Project", "WBS", "WBS Element", "PROJ", "PRPS"]}
+  ]
+}

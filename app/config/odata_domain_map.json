@@ -1,0 +1,102 @@
+{
+  "product": {
+    "tool_module": "odata_tools.product_tool",
+    "tool_function": "get_product",
+    "api_ord_id": "sap.s4:apiResource:API_PRODUCT_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Product / Material Master",
+      "Material Inventory Balance",
+      "Batch",
+      "Bill of Materials",
+      "Purchasing Info Record",
+      "Source List"
+    ]
+  },
+  "product_classification": {
+    "tool_module": "odata_tools.classification_tool",
+    "tool_function": "get_classification",
+    "api_ord_id": "sap.s4:apiResource:API_CLFN_PRODUCT_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Product / Material Master",
+      "Batch"
+    ]
+  },
+  "business_partner": {
+    "tool_module": "odata_tools.business_partner_tool",
+    "tool_function": "get_business_partner",
+    "api_ord_id": "sap.s4:apiResource:API_BUSINESS_PARTNER:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Business Partner - Customer",
+      "Business Partner - Supplier",
+      "Sales Order",
+      "Purchase Order",
+      "Pricing Condition"
+    ]
+  },
+  "gl_account": {
+    "tool_module": "odata_tools.gl_account_tool",
+    "tool_function": "get_gl_account",
+    "api_ord_id": "sap.s4:apiResource:API_GLACCOUNTINCHARTOFACCOUNTS_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "GL Account",
+      "GL Account Balance",
+      "Fixed Asset",
+      "Cost Center",
+      "Material Inventory Balance"
+    ]
+  },
+  "cost_center": {
+    "tool_module": "odata_tools.cost_center_tool",
+    "tool_function": "get_cost_center",
+    "api_ord_id": "sap.s4:apiResource:API_COSTCENTER_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Cost Center",
+      "Activity Type",
+      "Work Center",
+      "Routing",
+      "Production Version",
+      "Equipment",
+      "Functional Location"
+    ]
+  },
+  "profit_center": {
+    "tool_module": "odata_tools.profit_center_tool",
+    "tool_function": "get_profit_center",
+    "api_ord_id": "sap.s4:apiResource:API_PROFITCENTER_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Profit Center",
+      "Product / Material Master",
+      "Sales Order",
+      "GL Account Balance",
+      "Project / WBS Element"
+    ]
+  },
+  "fixed_asset": {
+    "tool_module": "odata_tools.fixed_asset_tool",
+    "tool_function": "get_fixed_asset",
+    "api_ord_id": "sap.s4:apiResource:CE_FIXEDASSET_0001:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Fixed Asset",
+      "Asset Transaction",
+      "Equipment"
+    ]
+  },
+  "bank": {
+    "tool_module": "odata_tools.bank_tool",
+    "tool_function": "get_bank",
+    "api_ord_id": "sap.s4:apiResource:API_BANKDETAIL_SRV:v1",
+    "access": "GET only",
+    "migration_objects": [
+      "Bank",
+      "Business Partner - Customer",
+      "Business Partner - Supplier"
+    ]
+  }
+}

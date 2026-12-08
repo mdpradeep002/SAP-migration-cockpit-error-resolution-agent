@@ -1,0 +1,9 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	G/L account 400000 does not exist in company code 1000	F5	354	89	2024-03-17 10:30:00
+Error	Posting period 001/2023 is not open for company code 1000	F5	201	89	2024-03-17 10:30:01
+Error	Document type SA not defined	F5	102	89	2024-03-17 10:30:02
+Warning	Amount 0.00 for line item 1 — zero balance posting	F5	730	12	2024-03-17 10:30:03
+Error	Profit center PC-ADMIN not assigned to company code 1000	KI	158	55	2024-03-17 10:30:04
+Error	Currency USD differs from company code currency EUR	F5	507	34	2024-03-17 10:30:05
+Warning	Cost center CC-1000 is locked for postings	KS	001	8	2024-03-17 10:30:06
+Error	Trading partner company code 2000 not defined in system	F5	391	21	2024-03-17 10:30:07

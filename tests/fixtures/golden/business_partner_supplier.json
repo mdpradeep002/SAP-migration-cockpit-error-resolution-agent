@@ -1,0 +1,64 @@
+{
+  "_comment": "Golden output for business_partner_supplier.txt fixture.",
+  "migration_object_hint": "Business Partner - Supplier",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 8,
+  "expected_groups": [
+    {
+      "message_class": "F2",
+      "message_number": "102",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "account_group", "key": "KRED"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "ME",
+      "message_number": "001",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "purchasing_organization", "key": "EORG"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F2",
+      "message_number": "315",
+      "expected_category_options": ["target_configuration", "value_mapping"],
+      "expected_live_checks": [{"entity": "payment_terms", "key": "Z030"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F2",
+      "message_number": "220",
+      "expected_category_options": ["missing_dependent_master_data", "target_configuration"],
+      "expected_live_checks": [{"entity": "gl_account", "key": "160000"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F2",
+      "message_number": "410",
+      "expected_category_options": ["missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "bank", "key": "20050000"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F2",
+      "message_number": "101",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "currency", "key": "EUR"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "FF",
+      "message_number": "805",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "tax_code", "key": "V1"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F2",
+      "message_number": "501",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

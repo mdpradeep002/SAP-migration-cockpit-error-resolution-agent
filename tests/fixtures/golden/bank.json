@@ -1,0 +1,50 @@
+{
+  "_comment": "Golden output for bank.txt fixture.",
+  "migration_object_hint": "Bank",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 6,
+  "expected_groups": [
+    {
+      "message_class": "BK",
+      "message_number": "001",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "BK",
+      "message_number": "010",
+      "expected_category_options": ["target_configuration", "value_mapping"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "BK",
+      "message_number": "025",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "BK",
+      "message_number": "015",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "BK",
+      "message_number": "030",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "BK",
+      "message_number": "040",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

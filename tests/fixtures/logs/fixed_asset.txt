@@ -1,0 +1,9 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	Asset class 3100 not defined in company code 1000	AA	325	52	2024-03-19 13:00:00
+Error	Depreciation area 15 not defined for company code 1000	AA	112	52	2024-03-19 13:00:01
+Error	Cost center PLANT-CC not found in controlling area 1000	KS	001	52	2024-03-19 13:00:02
+Warning	Acquisition value 0.00 — asset will be migrated with zero value	AA	780	18	2024-03-19 13:00:03
+Error	Number range Z1 not defined for asset class 3100	AA	201	52	2024-03-19 13:00:04
+Error	GL account 015100 not assigned to asset class 3100 / depreciation area 01	AA	450	52	2024-03-19 13:00:05
+Warning	Useful life 0 years — check depreciation start date	AA	790	11	2024-03-19 13:00:06
+Error	Business area 0001 not activated for company code 1000	F5	100	30	2024-03-19 13:00:07

@@ -1,0 +1,7 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	Bank country DE and bank key 70020270 combination already exists	BK	001	5	2024-03-20 14:00:00
+Error	Bank country US is not defined in the system	BK	010	12	2024-03-20 14:00:01
+Warning	SWIFT/BIC code DEUTDEDB is not valid (8 or 11 characters required)	BK	025	3	2024-03-20 14:00:02
+Error	Bank category 02 not defined	BK	015	8	2024-03-20 14:00:03
+Warning	City field for bank DEUT000001 exceeds 35 characters	BK	030	2	2024-03-20 14:00:04
+Error	Street address is mandatory for bank country US	BK	040	12	2024-03-20 14:00:05

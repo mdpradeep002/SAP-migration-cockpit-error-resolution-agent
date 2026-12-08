@@ -1,0 +1,143 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "parse_migration_log",
+      "description": "Parse a SAP Migration Cockpit message log exported as CSV or plain text. Sanitises content against prompt-injection, deduplicates by message class + number, and returns structured error groups ready for root-cause analysis.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "log_content": {
+            "type": "string",
+            "description": "Raw log content (CSV or tab-separated text from Migration Cockpit export)."
+          },
+          "migration_object": {
+            "type": "string",
+            "description": "Migration object name, e.g. 'Product / Material Master'. Optional — auto-detected if omitted."
+          },
+          "release": {
+            "type": "string",
+            "description": "S/4HANA release and edition, e.g. 'S/4HANA 2023 FPS02'."
+          }
+        },
+        "required": ["log_content"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "check_configuration",
+      "description": "Verify whether a configuration key exists for a whitelisted SAP configuration entity (company code, plant, controlling area, GL account, etc.). Currently mock-backed; swap ZAPI_MIG_CONFIG_CHECK_URL env var to use a real system.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "entity_name": {
+            "type": "string",
+            "description": "Name of the configuration entity. Whitelisted values include: company_code, plant, controlling_area, storage_location, sales_organization, distribution_channel, division, purchasing_organization, gl_account, cost_center, profit_center, asset_class, depreciation_area, payment_terms, tax_code, currency, unit_of_measure, valuation_class, account_group, product_type, product_group, purchasing_group, valuation_area, chart_of_accounts, number_range, mrp_controller, work_center_category."
+          },
+          "key_filters": {
+            "type": "object",
+            "description": "Key/value pairs to look up, e.g. {\"CompanyCode\": \"1000\"}.",
+            "additionalProperties": { "type": "string" }
+          }
+        },
+        "required": ["entity_name", "key_filters"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "query_s4_odata",
+      "description": "Perform a GET-only OData query against one of the 8 whitelisted S/4HANA APIs. Requires S4HANA_BASE_URL env var. Supports $filter, $select, $top (max 100).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "OData service name.",
+            "enum": [
+              "API_BANKDETAIL_SRV",
+              "API_BUSINESS_PARTNER",
+              "API_CLFN_PRODUCT_SRV",
+              "API_COSTCENTER_SRV",
+              "API_GLACCOUNTINCHARTOFACCOUNTS_SRV",
+              "API_PRODUCT_SRV",
+              "API_PROFITCENTER_SRV",
+              "CE_FIXEDASSET_0001"
+            ]
+          },
+          "entity_set": {
+            "type": "string",
+            "description": "Entity set name, e.g. 'A_Product', 'A_BusinessPartner'."
+          },
+          "filter": {
+            "type": "string",
+            "description": "OData $filter expression."
+          },
+          "select": {
+            "type": "string",
+            "description": "Comma-separated $select fields."
+          },
+          "top": {
+            "type": "integer",
+            "description": "Maximum records to return (capped at 100).",
+            "maximum": 100
+          },
+          "key": {
+            "type": "string",
+            "description": "Single-entity key predicate, e.g. \"Product='TG-11'\"."
+          }
+        },
+        "required": ["service", "entity_set"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "generate_resolution_report",
+      "description": "Build a structured resolution report from pre-collected evidence. Returns text report and structured JSON. Runs artefact-guard validation.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "evidence_results": {
+            "type": "array",
+            "description": "List of evidence dicts, one per error group.",
+            "items": { "type": "object" }
+          },
+          "migration_object": { "type": "string" },
+          "release": { "type": "string" },
+          "session_tool_responses": {
+            "type": "object",
+            "description": "Map of tool_name → raw_response for citation validation.",
+            "additionalProperties": {}
+          }
+        },
+        "required": ["evidence_results", "migration_object", "release"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "validate_citations",
+      "description": "Validate that every SAP Note number, KBA, URL, and transaction code cited in report sections actually appeared in a tool response from this session.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sections": {
+            "type": "array",
+            "items": { "type": "object" }
+          },
+          "session_tool_responses": {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        },
+        "required": ["sections", "session_tool_responses"]
+      }
+    }
+  }
+]

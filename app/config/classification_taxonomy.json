@@ -1,0 +1,50 @@
+{
+  "categories": {
+    "source_data": {
+      "label": "Source Data",
+      "description": "Invalid, malformed, missing, or out-of-range values in the source migration file itself.",
+      "heuristics": [
+        "message text references a field value that does not match expected format or length",
+        "message text indicates a required field is empty or null",
+        "message text references an invalid date, number, or character format"
+      ]
+    },
+    "value_mapping": {
+      "label": "Value Mapping",
+      "description": "Source code values not mapped to valid S/4HANA code values in the migration value mapping table.",
+      "heuristics": [
+        "message text references a code or key that cannot be mapped",
+        "message text mentions 'mapping', 'conversion', or 'value not found in mapping table'",
+        "source value exists but has no corresponding target system entry"
+      ]
+    },
+    "target_configuration": {
+      "label": "Target Configuration",
+      "description": "Required Customizing configuration entry missing or inactive in the target S/4HANA system.",
+      "heuristics": [
+        "message text references a configuration entity such as company code, plant, sales organization, controlling area, chart of accounts, depreciation area, number range",
+        "message text indicates an entry does not exist in a configuration table",
+        "check_configuration returns not_found for the referenced key"
+      ]
+    },
+    "missing_dependent_master_data": {
+      "label": "Missing Dependent Master Data",
+      "description": "A dependent master data record (product, business partner, cost center, profit center, GL account, fixed asset, bank) referenced in the migration object does not exist in the target system.",
+      "heuristics": [
+        "message text references a master data key (material number, BP number, cost center, GL account, asset number) that cannot be found",
+        "OData GET for the referenced key returns 404 or empty result",
+        "message text includes 'does not exist', 'not found', or 'has not been created'"
+      ]
+    },
+    "authorization_technical": {
+      "label": "Authorization / Technical",
+      "description": "Missing authorization objects, missing transports, technical programme errors, or infrastructure issues.",
+      "heuristics": [
+        "message text references an authorization check failure (SY-SUBRC, authority-check)",
+        "message text references a programme dump, short dump, or ABAP exception",
+        "message text references a missing transport or change request",
+        "message class is typically associated with technical/basis messages (e.g. SY, BRAIN)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	Material type ZROH is not defined in plant 1100	M3	305	47	2024-03-15 08:12:34
+Error	Unit of measure DRUM not found in unit of measure table	M3	800	23	2024-03-15 08:12:35
+Error	Valuation class 3030 not assigned to material type ZROH	M3	412	47	2024-03-15 08:12:36
+Warning	MRP controller Z01 does not exist in plant 1100	M3	290	47	2024-03-15 08:12:37
+Error	Material group ZPACK does not exist	M3	650	15	2024-03-15 08:12:38
+Error	Profit center DUMMY not found in controlling area 1000	KI	222	47	2024-03-15 08:12:39
+Error	Storage location SL01 not defined for plant 1100	M3	351	12	2024-03-15 08:12:40
+Warning	Base unit of measure PC differs from order unit EA	M3	801	8	2024-03-15 08:12:41

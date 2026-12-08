@@ -1,0 +1,57 @@
+{
+  "_comment": "Golden output for cost_center.txt fixture.",
+  "migration_object_hint": "Cost Center",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 7,
+  "expected_groups": [
+    {
+      "message_class": "KS",
+      "message_number": "010",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "controlling_area", "key": "1000"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "025",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KI",
+      "message_number": "222",
+      "expected_category_options": ["missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "profit_center", "key": "ZLOGIST"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "050",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "031",
+      "expected_category_options": ["missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "cost_center", "key": "ADMIN"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "015",
+      "expected_category_options": ["target_configuration", "source_data"],
+      "expected_live_checks": [{"entity": "currency", "key": "GBP"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "070",
+      "expected_category_options": ["target_configuration", "missing_dependent_master_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

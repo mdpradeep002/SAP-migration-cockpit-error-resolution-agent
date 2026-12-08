@@ -1,0 +1,79 @@
+{
+  "_comment": "Golden output for product_material_master.txt fixture. Used by eval/run_eval.py.",
+  "migration_object_hint": "Product / Material Master",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 8,
+  "expected_groups": [
+    {
+      "message_class": "M3",
+      "message_number": "305",
+      "expected_category_options": ["target_configuration", "missing_dependent_master_data"],
+      "expected_live_checks": [
+        {"entity": "plant", "key": "1100"},
+        {"entity": "product_type", "key": "ZROH"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "800",
+      "expected_category_options": ["target_configuration", "value_mapping"],
+      "expected_live_checks": [
+        {"entity": "unit_of_measure", "key": "DRUM"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "412",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [
+        {"entity": "valuation_class", "key": "3030"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "290",
+      "expected_category_options": ["target_configuration", "missing_dependent_master_data"],
+      "expected_live_checks": [
+        {"entity": "mrp_controller", "key": "Z01"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "650",
+      "expected_category_options": ["target_configuration", "value_mapping"],
+      "expected_live_checks": [
+        {"entity": "product_group", "key": "ZPACK"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KI",
+      "message_number": "222",
+      "expected_category_options": ["missing_dependent_master_data", "target_configuration"],
+      "expected_live_checks": [
+        {"entity": "profit_center", "key": "DUMMY"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "351",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [
+        {"entity": "storage_location", "key": "SL01"}
+      ],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "M3",
+      "message_number": "801",
+      "expected_category_options": ["source_data", "value_mapping"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

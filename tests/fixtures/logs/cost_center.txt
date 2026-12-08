@@ -1,0 +1,8 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	Controlling area 1000 is not assigned to company code 2000	KS	010	61	2024-03-18 11:00:00
+Error	Cost center category D not defined in controlling area 1000	KS	025	61	2024-03-18 11:00:01
+Error	Profit center ZLOGIST does not exist in controlling area 1000	KI	222	61	2024-03-18 11:00:02
+Warning	Validity period 01.01.2023 to 31.12.9999 overlaps existing entry	KS	050	30	2024-03-18 11:00:03
+Error	Responsible cost center ADMIN does not exist	KS	031	20	2024-03-18 11:00:04
+Error	Currency GBP not permitted in controlling area 1000 (EUR required)	KS	015	61	2024-03-18 11:00:05
+Warning	Cost center hierarchy node ZLOG not found	KS	070	45	2024-03-18 11:00:06

@@ -1,0 +1,64 @@
+{
+  "_comment": "Golden output for fixed_asset.txt fixture.",
+  "migration_object_hint": "Fixed Asset",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 8,
+  "expected_groups": [
+    {
+      "message_class": "AA",
+      "message_number": "325",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "asset_class", "key": "3100"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "AA",
+      "message_number": "112",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "depreciation_area", "key": "15"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "001",
+      "expected_category_options": ["missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "cost_center", "key": "PLANT-CC"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "AA",
+      "message_number": "780",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "AA",
+      "message_number": "201",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [{"entity": "number_range", "key": "Z1"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "AA",
+      "message_number": "450",
+      "expected_category_options": ["target_configuration", "missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "gl_account", "key": "015100"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "AA",
+      "message_number": "790",
+      "expected_category_options": ["source_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "100",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

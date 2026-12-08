@@ -1,0 +1,64 @@
+{
+  "_comment": "Golden output for gl_account_balance.txt fixture.",
+  "migration_object_hint": "GL Account Balance",
+  "release_hint": "S/4HANA 2023 FPS02",
+  "expected_group_count": 8,
+  "expected_groups": [
+    {
+      "message_class": "F5",
+      "message_number": "354",
+      "expected_category_options": ["missing_dependent_master_data"],
+      "expected_live_checks": [{"entity": "gl_account", "key": "400000"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "201",
+      "expected_category_options": ["target_configuration", "authorization_technical"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "102",
+      "expected_category_options": ["target_configuration"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "730",
+      "expected_category_options": ["source_data", "value_mapping"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KI",
+      "message_number": "158",
+      "expected_category_options": ["missing_dependent_master_data", "target_configuration"],
+      "expected_live_checks": [{"entity": "profit_center", "key": "PC-ADMIN"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "507",
+      "expected_category_options": ["source_data", "value_mapping"],
+      "expected_live_checks": [{"entity": "currency", "key": "USD"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "KS",
+      "message_number": "001",
+      "expected_category_options": ["authorization_technical", "target_configuration"],
+      "expected_live_checks": [{"entity": "cost_center", "key": "CC-1000"}],
+      "must_not_be_empty": true
+    },
+    {
+      "message_class": "F5",
+      "message_number": "391",
+      "expected_category_options": ["target_configuration", "missing_dependent_master_data"],
+      "expected_live_checks": [],
+      "must_not_be_empty": true
+    }
+  ]
+}

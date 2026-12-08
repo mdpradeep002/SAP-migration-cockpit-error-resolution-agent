@@ -1,0 +1,9 @@
+Type	Message Title	Message Class	Message Number	Message Count	Date and Time
+Error	Account group KRED not defined	F2	102	34	2024-03-16 09:00:01
+Error	Purchasing organization EORG not defined	ME	001	34	2024-03-16 09:00:02
+Error	Payment terms Z030 do not exist	F2	315	34	2024-03-16 09:00:03
+Error	Reconciliation account 160000 not found in chart of accounts INT	F2	220	34	2024-03-16 09:00:04
+Warning	Bank key 20050000 for country DE does not exist in bank master	F2	410	18	2024-03-16 09:00:05
+Error	Currency EUR not defined in company code 2000	F2	101	34	2024-03-16 09:00:06
+Error	Tax code V1 not found for country DE	FF	805	22	2024-03-16 09:00:07
+Warning	Street address field exceeds maximum length 35 characters	F2	501	6	2024-03-16 09:00:08
