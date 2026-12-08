@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-glaccountinchartofaccounts-mcp-server
+  description: "GL account in chart of accounts and account text read operations (GET only). Covers GL Account, GL Balance, Fixed Asset, Cost Center, Inventory Balance."
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_GLACCOUNTINCHARTOFACCOUNTS_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_GLACCOUNTINCHARTOFACCOUNTS_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-glaccountinchartofaccounts-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-glaccountinchartofaccounts-mcp-server:v1

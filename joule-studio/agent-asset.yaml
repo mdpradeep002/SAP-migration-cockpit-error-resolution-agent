@@ -1,0 +1,71 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: agent
+
+metadata:
+  name: sap-migration-cockpit-agent
+  description: Read-only SAP S/4HANA Migration Cockpit error resolution agent. Parses exported message logs for any standard migration object, groups errors by root cause, retrieves SAP Notes and Help documentation, checks live S/4HANA master data and configuration via OData APIs, and produces an evidence-backed resolution report.
+
+provides:
+  apis:
+    - name: sap-migration-cockpit-agent
+      kind: a2a
+      ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-migration-cockpit-agent:v1
+
+container:
+  buildPath: .
+  port: 5000
+
+agentCard:
+  name: SAP Migration Cockpit Error Resolution Agent
+  version: "1.0.0"
+  description: Read-only SAP S/4HANA Migration Cockpit error resolution agent. Parses exported message logs for any standard migration object, groups errors by root cause, retrieves SAP Notes and Help documentation, checks live S/4HANA master data and configuration via OData APIs, and produces an evidence-backed resolution report.
+
+probes:
+  startup:
+    path: /.well-known/agent.json
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 18
+  liveness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 15
+    periodSeconds: 10
+    timeoutSeconds: 5
+    failureThreshold: 3
+  readiness:
+    path: /.well-known/agent.json
+    initialDelaySeconds: 5
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 3
+
+requires:
+  # 8 OData MCP servers (GET only, generated from released SAP S/4HANA APIs)
+  - name: sap-s4-product-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-product-srv-mcp-server:v1
+  - name: sap-s4-clfn-product-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-clfn-product-srv-mcp-server:v1
+  - name: sap-s4-business-partner-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-business-partner-mcp-server:v1
+  - name: sap-s4-glaccountinchartofaccounts-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-glaccountinchartofaccounts-mcp-server:v1
+  - name: sap-s4-costcenter-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-costcenter-srv-mcp-server:v1
+  - name: sap-s4-profitcenter-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-profitcenter-srv-mcp-server:v1
+  - name: sap-s4-ce-fixedasset-0001-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-ce-fixedasset-0001-mcp-server:v1
+  - name: sap-s4-bankdetail-srv-mcp-server
+    kind: mcp-server
+    ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-bankdetail-srv-mcp-server:v1
+  # SAP_NOTES_MCP and SAP_DOCS_MCP are platform-provided runtime destinations.
+  # They are referenced by destination name in the agent system prompt and tool
+  # configuration only — they are not solution assets and carry no ORD ID here.

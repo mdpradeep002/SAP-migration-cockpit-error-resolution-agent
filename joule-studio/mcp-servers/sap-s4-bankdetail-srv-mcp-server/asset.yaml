@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-bankdetail-srv-mcp-server
+  description: "Bank master data read operations (GET only). Covers Bank, BP Customer and Supplier bank details."
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_BANKDETAIL_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_BANKDETAIL_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-bankdetail-srv-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-bankdetail-srv-mcp-server:v1

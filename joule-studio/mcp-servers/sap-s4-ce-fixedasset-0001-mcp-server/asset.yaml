@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-ce-fixedasset-0001-mcp-server
+  description: "Fixed asset master data read operations (GET only). Covers Fixed Asset, Asset Transaction, Equipment."
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: CE_FIXEDASSET_0001
+    kind: api
+    ordId: sap.s4:apiResource:CE_FIXEDASSET_0001:v1
+
+provides:
+  apis:
+    - name: sap-s4-ce-fixedasset-0001-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-ce-fixedasset-0001-mcp-server:v1

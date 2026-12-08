@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-business-partner-mcp-server
+  description: "Business partner read operations (GET only). Covers BP Customer, BP Supplier, Sales Order, Purchase Order, Pricing Condition."
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_BUSINESS_PARTNER
+    kind: api
+    ordId: sap.s4:apiResource:API_BUSINESS_PARTNER:v1
+
+provides:
+  apis:
+    - name: sap-s4-business-partner-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:sap-migration-cockpit-79e89.sap-s4-business-partner-mcp-server:v1

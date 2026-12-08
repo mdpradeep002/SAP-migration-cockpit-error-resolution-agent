@@ -1,0 +1,18 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: sap-migration-cockpit-79e89
+  version: "1.0.0"
+  description: SAP Migration Cockpit Error Resolution Agent — analyses Migration Cockpit message logs for any standard migration object, retrieves SAP Notes and Help documentation, checks live S/4HANA master data and configuration, and produces evidence-backed resolution reports.
+
+assets:
+  - ref: ./assets/sap-migration-cockpit-agent/asset.yaml
+  - ref: ./assets/sap-s4-product-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-clfn-product-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-business-partner-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-glaccountinchartofaccounts-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-costcenter-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-profitcenter-srv-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-ce-fixedasset-0001-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-bankdetail-srv-mcp-server/asset.yaml
