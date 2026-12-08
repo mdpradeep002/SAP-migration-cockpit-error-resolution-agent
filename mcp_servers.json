@@ -1,0 +1,39 @@
+{
+  "_comment": "External MCP server configuration for running the SAP Migration Cockpit Error Resolution Agent outside SAP Joule / BTP. Set 'enabled' to true and fill in url + auth when the server is available. When a server is disabled or unreachable, the agent skips it gracefully and marks the affected evidence groups 'Needs verification'.",
+  "external_mcp_servers": {
+    "SAP_NOTES_MCP": {
+      "description": "SAP Notes and KBA search MCP server. Provides search_notes tool queried by message class, message number, component and release.",
+      "url": "",
+      "auth": {
+        "type": "oauth2_client_credentials",
+        "token_url": "",
+        "client_id": "",
+        "client_secret": "",
+        "_comment_bearer": "Alternatively set type to 'bearer' and provide a static token below.",
+        "bearer_token": ""
+      },
+      "timeout_seconds": 30,
+      "enabled": false
+    },
+    "SAP_DOCS_MCP": {
+      "description": "SAP Help Portal documentation search MCP server. Provides search_help tool queried by migration object name, message text and release.",
+      "url": "",
+      "auth": {
+        "type": "oauth2_client_credentials",
+        "token_url": "",
+        "client_id": "",
+        "client_secret": "",
+        "_comment_bearer": "Alternatively set type to 'bearer' and provide a static token below.",
+        "bearer_token": ""
+      },
+      "timeout_seconds": 30,
+      "enabled": false
+    }
+  },
+  "s4hana_odata": {
+    "_comment": "S/4HANA OData base URL used by all 8 domain MCP tools when running locally. In Joule/BTP this is provided by the destination service. When running locally, set S4HANA_BASE_URL and S4HANA_API_KEY in .env.",
+    "base_url_env_var": "S4HANA_BASE_URL",
+    "api_key_env_var": "S4HANA_API_KEY",
+    "timeout_seconds": 30
+  }
+}

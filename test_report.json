@@ -1,0 +1,306 @@
+{
+  "summary": {
+    "total": 53,
+    "passed": 53,
+    "failed": 0,
+    "score": 100.0
+  },
+  "sections": [
+    {
+      "name": "Structure Tests",
+      "marker": "structure",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Server Tests",
+      "marker": "server",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Agent Tests",
+      "marker": "agent_tests",
+      "total": 53,
+      "passed": 53,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_fabricated_note_caught",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_valid_note_from_mock_passes",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_no_sources_no_violations",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_needs_verification_added_for_violation",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_multiple_sections_independent",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_found_plant",
+          "outcome": "passed",
+          "duration": 0.0005
+        },
+        {
+          "name": "test_not_found_plant",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_found_company_code",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_not_on_whitelist",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_all_whitelist_entities_recognised",
+          "outcome": "passed",
+          "duration": 0.003
+        },
+        {
+          "name": "test_mock_data_source_composite_key",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_interface_contract_mock",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_interface_contract_not_found",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_all_inputs_present",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_missing_release",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_missing_log",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_missing_all",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_auto_detect_product",
+          "outcome": "passed",
+          "duration": 0.0005
+        },
+        {
+          "name": "test_auto_detect_returns_match",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_unknown_object_allowed",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_full_pipeline_offline",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_parse_csv_filters_success_info",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_parse_csv_deduplicates",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_parse_csv_counts",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_injection_in_message_title",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_all_success_log",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_sanitise_basic",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_sanitise_injection",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_extract_value",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_sample_records_capped",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_server_disabled_returns_not_available",
+          "outcome": "passed",
+          "duration": 0.0019
+        },
+        {
+          "name": "test_server_enabled_no_url_returns_not_available",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_server_enabled_with_url_returns_available",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_call_disabled_server_returns_skipped",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_call_unreachable_server_returns_skipped",
+          "outcome": "passed",
+          "duration": 0.0229
+        },
+        {
+          "name": "test_env_var_overrides_url",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_env_var_overrides_token",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_missing_config_file_does_not_raise",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_s4hana_base_url_from_env",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_infer_product_from_keys",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_infer_business_partner_from_keys",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_infer_cost_center_from_keys",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_infer_bank_from_keys",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_no_keys_returns_none",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_no_non_get_calls",
+          "outcome": "passed",
+          "duration": 0.0006
+        },
+        {
+          "name": "test_domain_map_all_entries_valid",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_summary_table_row_count",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_all_required_fields_present",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_needs_verification_for_no_evidence",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_high_confidence_with_notes_and_evidence",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_most_important_next_action_present",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_responsible_role_mapping",
+          "outcome": "passed",
+          "duration": 0.0001
+        },
+        {
+          "name": "test_export_as_text",
+          "outcome": "passed",
+          "duration": 0.0001
+        }
+      ]
+    }
+  ]
+}

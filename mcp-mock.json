@@ -1,0 +1,602 @@
+{
+  "servers": {
+    "sap-s4-bankdetail-srv-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-bankdetail-srv-mcp-server",
+      "description": "MCP server for sap-s4-bankdetail-srv-mcp-server",
+      "tools": {
+        "list_a_bankdetail_for_api_bankdetail_srv": {
+          "description": "Retrieve a list of entities from the A_BankDetail collection in the api_bankdetail_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_bankdetail_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_bankdetail_for_api_bankdetail_srv": {
+          "description": "Retrieve a single entity by its key from the A_BankDetail collection in the api_bankdetail_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_bankdetail_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-business-partner-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-business-partner-mcp-server",
+      "description": "MCP server for sap-s4-business-partner-mcp-server",
+      "tools": {
+        "list_a_businesspartner_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_BusinessPartner collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_businesspartner_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_BusinessPartner collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_businesspartneraddress_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_BusinessPartnerAddress collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_businesspartneraddress_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_BusinessPartnerAddress collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_customercompany_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_CustomerCompany collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_customercompany_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_CustomerCompany collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_customersalesarea_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_CustomerSalesArea collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_customersalesarea_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_CustomerSalesArea collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_suppliercompany_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_SupplierCompany collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_suppliercompany_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_SupplierCompany collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_supplierpurchasingorg_for_api_business_partner": {
+          "description": "Retrieve a list of entities from the A_SupplierPurchasingOrg collection in the api_business_partner service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_supplierpurchasingorg_for_api_business_partner": {
+          "description": "Retrieve a single entity by its key from the A_SupplierPurchasingOrg collection in the api_business_partner service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_business_partner tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-ce-fixedasset-0001-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-ce-fixedasset-0001-mcp-server",
+      "description": "MCP server for sap-s4-ce-fixedasset-0001-mcp-server",
+      "tools": {
+        "list_fixedasset_for_sap_self": {
+          "description": "Retrieve a list of entities from the FixedAsset collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_fixedasset_for_sap_self": {
+          "description": "Retrieve a single entity by its key from the FixedAsset collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_fixedassetledger_for_sap_self": {
+          "description": "Retrieve a list of entities from the FixedAssetLedger collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_fixedassetledger_for_sap_self": {
+          "description": "Retrieve a single entity by its key from the FixedAssetLedger collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_fixedassetvaluation_for_sap_self": {
+          "description": "Retrieve a list of entities from the FixedAssetValuation collection in the sap_self service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_fixedassetvaluation_for_sap_self": {
+          "description": "Retrieve a single entity by its key from the FixedAssetValuation collection in the sap_self service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_sap_self tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-clfn-product-srv-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-clfn-product-srv-mcp-server",
+      "description": "MCP server for sap-s4-clfn-product-srv-mcp-server",
+      "tools": {
+        "list_a_clfnproduct_for_api_clfn_product_srv": {
+          "description": "Retrieve a list of entities from the A_ClfnProduct collection in the api_clfn_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_clfnproduct_for_api_clfn_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ClfnProduct collection in the api_clfn_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productcharc_for_api_clfn_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductCharc collection in the api_clfn_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productcharc_for_api_clfn_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductCharc collection in the api_clfn_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productclass_for_api_clfn_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductClass collection in the api_clfn_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productclass_for_api_clfn_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductClass collection in the api_clfn_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_clfn_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-costcenter-srv-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-costcenter-srv-mcp-server",
+      "description": "MCP server for sap-s4-costcenter-srv-mcp-server",
+      "tools": {
+        "list_a_costcenter_for_api_costcenter_srv": {
+          "description": "Retrieve a list of entities from the A_CostCenter collection in the api_costcenter_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_costcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_costcenter_for_api_costcenter_srv": {
+          "description": "Retrieve a single entity by its key from the A_CostCenter collection in the api_costcenter_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_costcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_costcentertext_for_api_costcenter_srv": {
+          "description": "Retrieve a list of entities from the A_CostCenterText collection in the api_costcenter_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_costcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_costcentertext_for_api_costcenter_srv": {
+          "description": "Retrieve a single entity by its key from the A_CostCenterText collection in the api_costcenter_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_costcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-glaccountinchartofaccounts-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-glaccountinchartofaccounts-mcp-server",
+      "description": "MCP server for sap-s4-glaccountinchartofaccounts-mcp-server",
+      "tools": {
+        "list_a_glaccountinchartofaccounts": {
+          "description": "Retrieve a list of entities from the A_GLAccountInChartOfAccounts collection in the api_glaccountinchartofaccounts_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_glaccountinchartofaccounts_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_glaccountinchartofaccounts": {
+          "description": "Retrieve a single entity by its key from the A_GLAccountInChartOfAccounts collection in the api_glaccountinchartofaccounts_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_glaccountinchartofaccounts_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_glaccounttext_for_api_glaccountinchartofaccounts_srv": {
+          "description": "Retrieve a list of entities from the A_GLAccountText collection in the api_glaccountinchartofaccounts_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_glaccountinchartofaccounts_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_glaccounttext_for_api_glaccountinchartofaccounts_srv": {
+          "description": "Retrieve a single entity by its key from the A_GLAccountText collection in the api_glaccountinchartofaccounts_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_glaccountinchartofaccounts_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-product-srv-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-product-srv-mcp-server",
+      "description": "MCP server for sap-s4-product-srv-mcp-server",
+      "tools": {
+        "list_a_product_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_Product collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_product_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_Product collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productdescription_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductDescription collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productdescription_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductDescription collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productplant_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductPlant collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productplant_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductPlant collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productstoragelocation_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductStorageLocation collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productstoragelocation_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductStorageLocation collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_productvaluation_for_api_product_srv": {
+          "description": "Retrieve a list of entities from the A_ProductValuation collection in the api_product_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_productvaluation_for_api_product_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProductValuation collection in the api_product_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_product_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    },
+    "sap-s4-profitcenter-srv-mcp-server": {
+      "mcp_server_name": "customer.build/sap-s4-profitcenter-srv-mcp-server",
+      "description": "MCP server for sap-s4-profitcenter-srv-mcp-server",
+      "tools": {
+        "list_a_prftctrcompanycodeassignment_for_api_profitcenter_srv": {
+          "description": "Retrieve a list of entities from the A_PrftCtrCompanyCodeAssignment collection in the api_profitcenter_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_prftctrcompanycodeassignment_for_api_profitcenter_srv": {
+          "description": "Retrieve a single entity by its key from the A_PrftCtrCompanyCodeAssignment collection in the api_profitcenter_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_profitcenter_for_api_profitcenter_srv": {
+          "description": "Retrieve a list of entities from the A_ProfitCenter collection in the api_profitcenter_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_profitcenter_for_api_profitcenter_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProfitCenter collection in the api_profitcenter_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        },
+        "list_a_profitcentertext_for_api_profitcenter_srv": {
+          "description": "Retrieve a list of entities from the A_ProfitCenterText collection in the api_profitcenter_srv service. Supports OData query options for filtering, sorting, ranking ($top), skipping ($skip), expanding related entities, counting, selecting specific properties. Only use attributes in the query options that are specified in the metadata. If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "value": []
+          }
+        },
+        "get_a_profitcentertext_for_api_profitcenter_srv": {
+          "description": "Retrieve a single entity by its key from the A_ProfitCenterText collection in the api_profitcenter_srv service. Provide the key property value(s) to identify the specific entity to retrieve. Supports OData query options for selecting specific properties ($select), expanding related entities ($expand). If the structure of the entity is not known, call get_metadata_api_profitcenter_srv tool first to get the metadata.",
+          "input_schema": {
+            "type": "object",
+            "properties": {},
+            "required": []
+          },
+          "mock_response": {
+            "d": {}
+          }
+        }
+      }
+    }
+  }
+}
