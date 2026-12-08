@@ -26,8 +26,8 @@ It returns an evidence-backed resolution report:
 ## Try it in 2 minutes (Claude Code / Codex / any coding agent)
 
 ```bash
-git clone https://github.com/<your-username>/migration-cockpit-error-resolution-agent.git
-cd migration-cockpit-error-resolution-agent
+git clone https://github.com/mdpradeep002/SAP-migration-cockpit-error-resolution-agent.git
+cd SAP-migration-cockpit-error-resolution-agent
 pip install -r requirements-standalone.txt
 ```
 
